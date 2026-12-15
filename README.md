@@ -1,6 +1,9 @@
 # Project #26: Supplier Delivery Performance Dashboard
 
-End-to-end supply chain & procurement analytics project built with **Python (Pandas)**, **Oracle SQL**, and **Power BI**, featuring synthetic star-schema data generation, automated anomaly quarantine, independent pure-Python (`csv.DictReader`) verification, SQL parity testing, dashboard preview charts, a 3-page PDF project report, and an HD demo walkthrough video.
+**Live Interactive Dashboard:** https://anchalkushwaha-12-supplier-delivery-performance-dash-app-jps3ca.streamlit.app/  
+**GitHub Repository:** https://github.com/anchalkushwaha-12/supplier-delivery-performance-dashboard_Anchal_kushwaha_2500320100191
+
+End-to-end supply chain & procurement analytics project built with **Python (Pandas)**, **Oracle SQL**, **Power BI**, and **Streamlit**, featuring synthetic star-schema data generation, automated anomaly quarantine, independent pure-Python (`csv.DictReader`) verification, SQL parity testing, dashboard preview charts, a 3-page PDF project report, and an HD demo walkthrough video.
 
 ---
 
