@@ -1,0 +1,22 @@
+SUPPLIER DELIVERY PERFORMANCE - DATA QUALITY & AUDIT REPORT
+============================================================
+Suppliers loaded: 12
+Items loaded: 20
+Raw purchase order rows loaded: 4828
+Date format strings normalized (YYYY/MM/DD -> YYYY-MM-DD): 20
+Duplicate PO IDs quarantined: 28
+Missing delivery dates quarantined: 42
+Deliveries dated before order date quarantined: 18
+Invalid quantities quarantined: 16
+Unknown supplier/item FKs quarantined: 16
+Total quarantined records: 120
+Clean valid purchase orders retained: 4708
+------------------------------------------------------------
+Valid early deliveries (delay_days < 0, counted On-Time): 975
+Valid partial shipments (received_qty < ordered_qty): 398
+Valid late deliveries (delay_days > 0): 939
+Overall On-Time Rate: 80.06%
+Overall In-Full Rate: 91.55%
+Overall OTIF Rate: 73.92%
+Overall Avg Delay Days: 0.52
+Total Clean PO Value: 308,359,650.00

@@ -1,0 +1,13 @@
+supplier_id,supplier_name,region,tier,sla_lead_days
+1,Apex Components Ltd,West,Strategic,5
+2,Bharat Precision Tools,North,Preferred,7
+3,Crown Fasteners Co,South,Standard,10
+4,Delta Packaging Corp,East,Standard,8
+5,Everest Electronics,South,Strategic,6
+6,Falcon Logistics Supply,North,Preferred,7
+7,Global Steel Works,East,Preferred,12
+8,Horizon Polymers,West,Standard,9
+9,Indus Bearings Pvt,West,Strategic,5
+10,Jupiter Cables Ltd,North,Preferred,8
+11,Keystone Alloys,East,Standard,11
+12,Metro Valves Inc,South,Preferred,7

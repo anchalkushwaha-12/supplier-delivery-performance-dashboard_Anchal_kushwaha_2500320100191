@@ -1,0 +1,21 @@
+item_id,item_name,category,unit_cost
+1,CNC Shaft Assembly,Mechanical,1850
+2,Hex Bolt Kit,Mechanical,320
+3,Ball Bearing 6205,Mechanical,640
+4,Hydraulic Valve,Mechanical,2450
+5,Steel Flange,Mechanical,1120
+6,PCB Controller,Electronics,3200
+7,Proximity Sensor,Electronics,1450
+8,Power Relay Module,Electronics,780
+9,Servo Drive Unit,Electronics,4800
+10,Thermal Switch,Electronics,590
+11,Corrugated Carton,Packaging,240
+12,Stretch Film Roll,Packaging,410
+13,Foam Insert Pack,Packaging,310
+14,Pallet Strapping,Packaging,280
+15,Anti-Static Bag,Packaging,190
+16,Aluminum Ingot,Raw Materials,2900
+17,Copper Wire Spool,Raw Materials,2150
+18,ABS Resin Pellets,Raw Materials,1380
+19,Stainless Sheet,Raw Materials,3650
+20,Industrial Sealant,Raw Materials,720

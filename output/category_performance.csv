@@ -1,0 +1,5 @@
+category,total_pos,total_po_value,on_time_pos,in_full_pos,otif_pos,avg_delay_days,on_time_rate_pct,in_full_rate_pct,otif_rate_pct
+Electronics,1178,116077950.0,1010,1108,952,-0.18,85.74,94.06,80.81
+Mechanical,1196,69642550.0,992,1131,941,0.15,82.94,94.57,78.68
+Packaging,1193,14380100.0,884,1042,778,1.23,74.1,87.34,65.21
+Raw Materials,1141,108259050.0,883,1029,809,0.89,77.39,90.18,70.9

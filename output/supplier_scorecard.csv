@@ -1,0 +1,13 @@
+supplier_id,supplier_name,region,tier,sla_lead_days,total_pos,total_ordered_qty,total_received_qty,total_po_value,early_deliveries,on_time_pos,in_full_pos,otif_pos,avg_delay_days,partial_shipments,on_time_rate_pct,in_full_rate_pct,otif_rate_pct,supplier_score,performance_rank
+5,Everest Electronics,South,Strategic,6,229,10220,10186,23515700.0,71,210,225,206,-0.55,4,91.7,98.25,89.96,92.49,1
+1,Apex Components Ltd,West,Strategic,5,465,20715,20483,35765300.0,162,427,449,414,-0.7,16,91.83,96.56,89.03,92.06,2
+9,Indus Bearings Pvt,West,Strategic,5,478,22035,21820,39707600.0,149,416,461,400,-0.41,17,87.03,96.44,83.68,87.95,3
+12,Metro Valves Inc,South,Preferred,7,512,21565,21180,39034250.0,132,446,482,417,-0.24,30,87.11,94.14,81.45,86.86,4
+2,Bharat Precision Tools,North,Preferred,7,472,19450,19225,31844500.0,109,396,454,384,0.06,18,83.9,96.19,81.36,85.73,5
+10,Jupiter Cables Ltd,North,Preferred,8,488,21305,21009,29419650.0,99,403,456,377,0.2,32,82.58,93.44,77.25,83.0,6
+6,Falcon Logistics Supply,North,Preferred,7,491,20145,19809,22712150.0,89,395,446,358,0.46,45,80.45,90.84,72.91,79.67,7
+7,Global Steel Works,East,Preferred,12,228,10550,10168,23466000.0,24,169,203,153,1.26,25,74.12,89.04,67.11,73.27,8
+4,Delta Packaging Corp,East,Standard,8,232,10560,10044,2994450.0,28,171,193,142,1.31,39,73.71,83.19,61.21,70.1,9
+11,Keystone Alloys,East,Standard,11,458,19555,18934,23042600.0,40,311,400,272,1.67,58,67.9,87.34,59.39,66.73,10
+3,Crown Fasteners Co,South,Standard,10,224,10125,9803,14321250.0,20,147,197,130,1.92,27,65.63,87.95,58.04,64.87,11
+8,Horizon Polymers,West,Standard,9,431,18585,17409,22536200.0,52,278,344,227,2.5,87,64.5,79.81,52.67,60.69,12

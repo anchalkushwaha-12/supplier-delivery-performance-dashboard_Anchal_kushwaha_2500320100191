@@ -1,0 +1,6 @@
+supplier_id,supplier_name,manual_pos,pandas_pos,manual_on_time_pct,pandas_on_time_pct,manual_otif_pct,pandas_otif_pct,result
+1,Apex Components Ltd,465,465,91.83,91.83,89.03,89.03,PASS
+3,Crown Fasteners Co,224,224,65.63,65.63,58.04,58.04,PASS
+5,Everest Electronics,229,229,91.7,91.7,89.96,89.96,PASS
+8,Horizon Polymers,431,431,64.5,64.5,52.67,52.67,PASS
+12,Metro Valves Inc,512,512,87.11,87.11,81.45,81.45,PASS
